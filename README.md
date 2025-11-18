@@ -4,7 +4,7 @@
 
 ### 1. Pendahuluan
 
-Website ini bertujuan untuk menyediakan platform bagi pengguna yang ingin mengakses informasi keagamaan, menggunakan sistem help desk untuk pengajuan sertifikat halal secara mandiri, membaca fatwa, mengakses materi moderasi-toleransi, perpustakaan digital, forum diskusi, dan fitur chatbot AI. Sistem ini juga terintegrasi dengan WhatsApp untuk komunikasi langsung. Sistem ini akan memiliki beberapa peran pengguna dengan hak akses berbeda, termasuk Superadmin, Admin Konten, Admin Sertifikat, dan User. Sistem akan dibangun menggunakan PHP Native, MySQL, Apache Server, dengan frontend News5 dan backend Morvin_HTML_v1.2.0. Fitur keamanan tambahan seperti Multi-Factor Authentication (MFA) dan audit logging juga diimplementasikan.
+Website ini bertujuan untuk menyediakan platform bagi pengguna yang ingin mengakses informasi keagamaan, menggunakan sistem help desk untuk pengajuan sertifikat halal secara mandiri, membaca fatwa, mengakses materi moderasi-toleransi, perpustakaan digital, forum diskusi, dan fitur chatbot AI. Sistem ini juga terintegrasi dengan WhatsApp untuk komunikasi langsung. Sistem ini akan memiliki beberapa peran pengguna dengan hak akses berbeda, termasuk Superadmin, Admin Konten, Admin Sertifikat, dan User. Sistem akan dibangun menggunakan PHP Native, MySQL, Apache Server, dengan frontend Cloning Kemenag.go.id & Improv dan backend Tabler UI. Fitur keamanan tambahan seperti Multi-Factor Authentication (MFA) dan audit logging juga diimplementasikan.
 
 ### 2. Teknologi yang Digunakan
 
